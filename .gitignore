@@ -57,3 +57,6 @@ bun.lockb
 
 # keep example env files tracked
 !.env.example
+
+# Linera applications
+8192/
