@@ -34,3 +34,26 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# additional tooling and build outputs
+dist/
+.vite/
+.cache/
+.turbo/
+
+# package manager stores/locks (using npm lockfile)
+.pnpm-store/
+.bun/
+pnpm-lock.yaml
+yarn.lock
+bun.lockb
+
+# coverage output
+.nyc_output/
+
+# editors/IDE
+.vscode/
+.idea/
+
+# keep example env files tracked
+!.env.example
